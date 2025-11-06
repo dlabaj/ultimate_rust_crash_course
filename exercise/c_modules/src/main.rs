@@ -1,3 +1,6 @@
+use animal::*;
+use animal::sound::*;
+
 // 1. Organize code into a library without changing the output of the program.
 //
 // For each step of this exercise, you should be able to run the program before and after your
@@ -11,9 +14,7 @@
 //
 // Hint: the name of the library is defined in Cargo.toml
 
-const FIRST: i32 = 1;
-const SECOND: i32 = 2;
-const THIRD: i32 = 3;
+
 
 // 2. Create a library module named `sound` and move the animal functions into it.
 //
@@ -24,18 +25,6 @@ const THIRD: i32 = 3;
 // - Add a `use` statement to bring the `sound` module into scope.
 // - Change the function calls to access the functions through the `sound` module.
 //   For example: sound::dog()
-
-fn dog() {
-    println!("Dog goes WOOF!");
-}
-
-fn cat() {
-    println!("Cat goes MEOW!");
-}
-
-fn fox() {
-    println!("What does the fox say???");
-}
 
 fn main() {
     print!("Listening to animal {}: ", FIRST);
